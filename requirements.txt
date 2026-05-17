@@ -1,0 +1,13 @@
+# Core ML
+scikit-learn>=1.3
+pandas>=2.0
+numpy>=1.25
+matplotlib>=3.7
+scipy>=1.11
+
+# GCP Vertex AI (optional — only needed for deployment)
+google-cloud-aiplatform>=1.38
+google-cloud-storage>=2.10
+
+# Utilities
+joblib>=1.3
